@@ -8,4 +8,4 @@
 # The container cyberbro is not running
 1. Edit `secrets.json` with the updated values
 2. ```docker compose up --build --no-cache```
-3. Then go to http://127.0.0.1:5000 and user Cyberbro.
+3. Then go to http://127.0.0.1:5000 and use Cyberbro.
