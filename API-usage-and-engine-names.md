@@ -1,6 +1,6 @@
 # Cyberbro API
 
-* The API is available at `/api/` (or you prefix if you have changed it in the advanced options) and can be accessed via the GUI or command-line.
+* The API is available at `/api/` (or your custom prefix if you have changed it using the advanced options) and can be accessed via the GUI or command-line.
 
 **There are currently 3 endpoints:**
 
