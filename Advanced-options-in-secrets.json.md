@@ -23,3 +23,7 @@ This options will be applied only if the script `prod/advanced_config.py` is run
 
 > [!NOTE]
 > This variable is optional, so if it doesn't exist in `secrets.json`, all engines will be displayed in the GUI.
+
+> [!TIP]
+> Example: for the demo instance of cyberbro, only these engines are used: 
+> `"gui_enabled_engines": ["reverse_dns", "rdap", "ipquery", "abuseipdb", "virustotal", "spur", "google_safe_browsing", "shodan", "phishtank", "threatfox", "urlscan", "google", "github", "opencti", "abusix"]`
