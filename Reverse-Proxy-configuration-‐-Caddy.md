@@ -9,6 +9,9 @@ sudo nano /etc/caddy/Caddyfile
 # 127.0.0.1 is your host. It can be the IP of the docker container.
 cyberbro.example.com {
         reverse_proxy http://127.0.0.1:5000
+        header {
+            Access-Control-Allow-Origin https://cyberbro.example.com # be very careful, you can put * at your own risk.
+        }
 }
 ```
 4. Reload the configuration
