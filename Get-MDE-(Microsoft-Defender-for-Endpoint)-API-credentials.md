@@ -12,8 +12,8 @@ Additionally, you need to assign the appropriate API permissions to your applica
 ## Steps to Obtain API Credentials
 
 ### 1. Register an Application in Azure AD
-1. Go to the [Azure Portal](https://portal.azure.com/).
-2. Navigate to **Entra ID** > **App registrations**.
+1. Go to the [**Azure Portal**](https://portal.azure.com/).
+2. Navigate to [**Entra ID** > **App registrations**](https://portal.azure.com/#view/Microsoft_AAD_RegisteredApps/ApplicationsListBlade).
 3. Click **New registration**.
 4. Enter a name for your application.
 5. Select the supported account types.
