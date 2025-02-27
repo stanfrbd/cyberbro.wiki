@@ -5,6 +5,10 @@
 > **Falcon Insight XDR** is required to access the API (Device Count). \
 > **Falcon Intelligence** or **Falcon Intelligence Premium** is required to access the API (CTI Data).
 
+> [!NOTE]
+> You can use Cyberbro with **Falcon Insight XDR** only but the CTI data won't be displayed, \
+> you will just have Device Count (on how many devices the observable was seen).
+
 To interact with the Crowdstrike API, you need to obtain the following credentials:
 - Client ID (`crowdstrike_client_id` in `secrets.json` or `CROWDSTRIKE_CLIENT_ID` environment variable).
 - Client Secret (`crowdstrike_client_secret` in `secrets.json` or `CROWDSTRIKE_CLIENT_SECRET` environment variable).
