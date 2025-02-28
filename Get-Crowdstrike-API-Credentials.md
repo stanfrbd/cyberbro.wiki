@@ -49,3 +49,10 @@ You now have the Client ID and Client Secret required to authenticate with the C
 Additionally, you have assigned the necessary permissions to interact with Indicators of Compromise (IOC) and Intel.
 
 For more information, consult the official documentation: https://falcon.crowdstrike.com/documentation/page/a2a7fc0e/crowdstrike-oauth2-based-apis
+
+## Screenshots
+
+![image](https://github.com/user-attachments/assets/e41da79a-065b-4aba-9b73-9c4d25c37bb5)
+
+![image](https://github.com/user-attachments/assets/228ddfe4-c5d6-4d1a-ad50-c086c7e1b2f2)
+
