@@ -50,6 +50,9 @@ Additionally, you have assigned the necessary permissions to interact with Indic
 
 For more information, consult the official documentation: https://falcon.crowdstrike.com/documentation/page/a2a7fc0e/crowdstrike-oauth2-based-apis
 
+> [!NOTE]
+> To configure the Falcon link (clickable in the GUI), users may utilize the optional `"crowdstrike_falcon_base_url": "https://falcon.crowdstrike.com"` setting in `secrets.json` or the `CROWDSTRIKE_FALCON_BASE_URL` environment variable. By default, this variable is set to "https://falcon.crowdstrike.com". For instance, those operating within the US2 region should specify the prefix as "https://falcon.us-2.crowdstrike.com".
+
 ## Screenshots
 
 ![image](https://github.com/user-attachments/assets/e41da79a-065b-4aba-9b73-9c4d25c37bb5)
