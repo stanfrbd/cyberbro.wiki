@@ -10,8 +10,8 @@
 > you will just have Device Count (on how many devices the observable was seen).
 
 To interact with the Crowdstrike API, you need to obtain the following credentials:
-- Client ID (`crowdstrike_client_id` in `secrets.json` or `CROWDSTRIKE_CLIENT_ID` environment variable).
-- Client Secret (`crowdstrike_client_secret` in `secrets.json` or `CROWDSTRIKE_CLIENT_SECRET` environment variable).
+- Client ID (`"crowdstrike_client_id"` in `secrets.json` or `CROWDSTRIKE_CLIENT_ID` environment variable).
+- Client Secret (`"crowdstrike_client_secret"` in `secrets.json` or `CROWDSTRIKE_CLIENT_SECRET` environment variable).
 
 Additionally, you need to assign the appropriate API permissions to your application to interact with Indicators of Compromise (IOC) and Intel.
 
