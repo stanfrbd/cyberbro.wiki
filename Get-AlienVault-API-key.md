@@ -23,5 +23,5 @@ AlienVault OTX (Open Threat Exchange) is a collaborative threat intelligence pla
 > [!NOTE]
 > Keep your API key confidential. If you believe your key has been compromised, you can regenerate it from the same settings page.
 
-Fill the `secrets.json` file with `"otx_api_key"` \
-or use the environment variable `OTX_API_KEY` in your configuration or docker-compose file.
+Fill the `secrets.json` file with `"alienvault"` \
+or use the environment variable `ALIENVAULT` in your configuration or docker-compose file.
